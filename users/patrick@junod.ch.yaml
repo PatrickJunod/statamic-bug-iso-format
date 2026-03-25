@@ -2,3 +2,7 @@ name: pat
 super: true
 id: e4597b18-567d-475a-83d8-3143fc445028
 password_hash: $2y$12$8oaPzAhTXLnFdoPO3csEoeX1b3/deQTrhFxVgOWnXsyYFiZCzZPIa
+preferences:
+  collections:
+    pages:
+      view: tree

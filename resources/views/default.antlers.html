@@ -1,1 +1,13 @@
-{{ content }}
+<div class="prose">
+    <h1>Bug with iso_format</h1>
+
+    <h2>Config:</h2>
+    Site:Locale: {{ site:lang }}<br>
+    Locale: {{ site:locale }}<br>
+    App Locale: {{ config:app.locale }}
+    <h2>Date:</h2>
+    <p>{{ current_date_field_test | iso_format('LL') }}</p>
+    <p><small>Should be in french for the french page and german for german page. But it stays in the current APP_LOCALE language</small></p>
+    <a style="text-decoration: underline;" href="/de">German page</a>
+    <a style="text-decoration: underline;" href="/">French page</a>
+</div>

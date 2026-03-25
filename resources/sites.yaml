@@ -1,0 +1,10 @@
+default:
+  name: FR
+  url: /
+  locale: fr_CH
+  lang: fr
+de:
+  name: DE
+  url: /de/
+  locale: de_DE
+  lang: de_CH
